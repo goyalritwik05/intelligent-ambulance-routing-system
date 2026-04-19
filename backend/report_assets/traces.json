@@ -1,0 +1,765 @@
+{
+  "source": {
+    "id": 14,
+    "symbol": "9",
+    "label": "Mumbai Airport Terminal 1"
+  },
+  "destination": {
+    "id": 4,
+    "symbol": "D",
+    "label": "Lilavati Hospital"
+  },
+  "mapping": {
+    "hospitals": [
+      {
+        "symbol": "A",
+        "id": 1,
+        "label": "KEM Hospital, Parel"
+      },
+      {
+        "symbol": "B",
+        "id": 2,
+        "label": "Sion Hospital"
+      },
+      {
+        "symbol": "C",
+        "id": 3,
+        "label": "Nair Hospital"
+      },
+      {
+        "symbol": "D",
+        "id": 4,
+        "label": "Lilavati Hospital"
+      },
+      {
+        "symbol": "E",
+        "id": 5,
+        "label": "Cooper Hospital"
+      }
+    ],
+    "stations": [
+      {
+        "symbol": "1",
+        "id": 6,
+        "label": "CSMT Station"
+      },
+      {
+        "symbol": "2",
+        "id": 7,
+        "label": "Dadar Station"
+      },
+      {
+        "symbol": "3",
+        "id": 8,
+        "label": "Bandra Station"
+      },
+      {
+        "symbol": "4",
+        "id": 9,
+        "label": "Andheri Station"
+      },
+      {
+        "symbol": "5",
+        "id": 10,
+        "label": "Kurla Station"
+      },
+      {
+        "symbol": "6",
+        "id": 11,
+        "label": "Parel Ambulance Depot"
+      },
+      {
+        "symbol": "7",
+        "id": 12,
+        "label": "Andheri Ambulance Depot"
+      },
+      {
+        "symbol": "8",
+        "id": 13,
+        "label": "Juhu Circle"
+      },
+      {
+        "symbol": "9",
+        "id": 14,
+        "label": "Mumbai Airport Terminal 1"
+      },
+      {
+        "symbol": "10",
+        "id": 15,
+        "label": "BKC Jio World Drive"
+      },
+      {
+        "symbol": "11",
+        "id": 16,
+        "label": "Dharavi 90 Feet Road"
+      },
+      {
+        "symbol": "12",
+        "id": 17,
+        "label": "Shivaji Park"
+      },
+      {
+        "symbol": "13",
+        "id": 18,
+        "label": "Siddhivinayak Temple"
+      },
+      {
+        "symbol": "14",
+        "id": 19,
+        "label": "Haji Ali Dargah"
+      },
+      {
+        "symbol": "15",
+        "id": 20,
+        "label": "Byculla Zoo"
+      }
+    ]
+  },
+  "dijkstra": {
+    "distance": 5679,
+    "pathSymbols": [
+      "9",
+      "D"
+    ],
+    "pathIds": [
+      14,
+      4
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "selected": "9",
+        "dist": 0,
+        "updates": [
+          {
+            "to": "B",
+            "old": null,
+            "new": 4792,
+            "via": "9"
+          },
+          {
+            "to": "D",
+            "old": null,
+            "new": 5679,
+            "via": "9"
+          },
+          {
+            "to": "E",
+            "old": null,
+            "new": 4066,
+            "via": "9"
+          },
+          {
+            "to": "3",
+            "old": null,
+            "new": 4714,
+            "via": "9"
+          },
+          {
+            "to": "4",
+            "old": null,
+            "new": 3908,
+            "via": "9"
+          },
+          {
+            "to": "5",
+            "old": null,
+            "new": 2358,
+            "via": "9"
+          },
+          {
+            "to": "7",
+            "old": null,
+            "new": 3247,
+            "via": "9"
+          },
+          {
+            "to": "8",
+            "old": null,
+            "new": 4570,
+            "via": "9"
+          },
+          {
+            "to": "10",
+            "old": null,
+            "new": 2914,
+            "via": "9"
+          },
+          {
+            "to": "11",
+            "old": null,
+            "new": 5177,
+            "via": "9"
+          }
+        ],
+        "frontier": [
+          {
+            "node": "5",
+            "cost": 2358
+          },
+          {
+            "node": "10",
+            "cost": 2914
+          },
+          {
+            "node": "7",
+            "cost": 3247
+          },
+          {
+            "node": "4",
+            "cost": 3908
+          },
+          {
+            "node": "E",
+            "cost": 4066
+          },
+          {
+            "node": "8",
+            "cost": 4570
+          },
+          {
+            "node": "3",
+            "cost": 4714
+          },
+          {
+            "node": "B",
+            "cost": 4792
+          },
+          {
+            "node": "11",
+            "cost": 5177
+          },
+          {
+            "node": "D",
+            "cost": 5679
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "selected": "5",
+        "dist": 2358,
+        "updates": [],
+        "frontier": [
+          {
+            "node": "10",
+            "cost": 2914
+          },
+          {
+            "node": "7",
+            "cost": 3247
+          },
+          {
+            "node": "4",
+            "cost": 3908
+          },
+          {
+            "node": "E",
+            "cost": 4066
+          },
+          {
+            "node": "8",
+            "cost": 4570
+          },
+          {
+            "node": "3",
+            "cost": 4714
+          },
+          {
+            "node": "B",
+            "cost": 4792
+          },
+          {
+            "node": "11",
+            "cost": 5177
+          },
+          {
+            "node": "D",
+            "cost": 5679
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "selected": "10",
+        "dist": 2914,
+        "updates": [],
+        "frontier": [
+          {
+            "node": "7",
+            "cost": 3247
+          },
+          {
+            "node": "4",
+            "cost": 3908
+          },
+          {
+            "node": "E",
+            "cost": 4066
+          },
+          {
+            "node": "8",
+            "cost": 4570
+          },
+          {
+            "node": "3",
+            "cost": 4714
+          },
+          {
+            "node": "B",
+            "cost": 4792
+          },
+          {
+            "node": "11",
+            "cost": 5177
+          },
+          {
+            "node": "D",
+            "cost": 5679
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "selected": "7",
+        "dist": 3247,
+        "updates": [],
+        "frontier": [
+          {
+            "node": "4",
+            "cost": 3908
+          },
+          {
+            "node": "E",
+            "cost": 4066
+          },
+          {
+            "node": "8",
+            "cost": 4570
+          },
+          {
+            "node": "3",
+            "cost": 4714
+          },
+          {
+            "node": "B",
+            "cost": 4792
+          },
+          {
+            "node": "11",
+            "cost": 5177
+          },
+          {
+            "node": "D",
+            "cost": 5679
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "selected": "4",
+        "dist": 3908,
+        "updates": [],
+        "frontier": [
+          {
+            "node": "E",
+            "cost": 4066
+          },
+          {
+            "node": "8",
+            "cost": 4570
+          },
+          {
+            "node": "3",
+            "cost": 4714
+          },
+          {
+            "node": "B",
+            "cost": 4792
+          },
+          {
+            "node": "11",
+            "cost": 5177
+          },
+          {
+            "node": "D",
+            "cost": 5679
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "selected": "E",
+        "dist": 4066,
+        "updates": [],
+        "frontier": [
+          {
+            "node": "8",
+            "cost": 4570
+          },
+          {
+            "node": "3",
+            "cost": 4714
+          },
+          {
+            "node": "B",
+            "cost": 4792
+          },
+          {
+            "node": "11",
+            "cost": 5177
+          },
+          {
+            "node": "D",
+            "cost": 5679
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "selected": "8",
+        "dist": 4570,
+        "updates": [],
+        "frontier": [
+          {
+            "node": "3",
+            "cost": 4714
+          },
+          {
+            "node": "B",
+            "cost": 4792
+          },
+          {
+            "node": "11",
+            "cost": 5177
+          },
+          {
+            "node": "D",
+            "cost": 5679
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "selected": "3",
+        "dist": 4714,
+        "updates": [
+          {
+            "to": "12",
+            "old": null,
+            "new": 7791,
+            "via": "3"
+          }
+        ],
+        "frontier": [
+          {
+            "node": "B",
+            "cost": 4792
+          },
+          {
+            "node": "11",
+            "cost": 5177
+          },
+          {
+            "node": "D",
+            "cost": 5679
+          },
+          {
+            "node": "12",
+            "cost": 7791
+          }
+        ]
+      },
+      {
+        "step": 9,
+        "selected": "B",
+        "dist": 4792,
+        "updates": [
+          {
+            "to": "2",
+            "old": null,
+            "new": 8305,
+            "via": "B"
+          }
+        ],
+        "frontier": [
+          {
+            "node": "11",
+            "cost": 5177
+          },
+          {
+            "node": "D",
+            "cost": 5679
+          },
+          {
+            "node": "12",
+            "cost": 7791
+          },
+          {
+            "node": "2",
+            "cost": 8305
+          }
+        ]
+      },
+      {
+        "step": 10,
+        "selected": "11",
+        "dist": 5177,
+        "updates": [
+          {
+            "to": "2",
+            "old": 8305,
+            "new": 8256,
+            "via": "11"
+          }
+        ],
+        "frontier": [
+          {
+            "node": "D",
+            "cost": 5679
+          },
+          {
+            "node": "12",
+            "cost": 7791
+          },
+          {
+            "node": "2",
+            "cost": 8256
+          },
+          {
+            "node": "2",
+            "cost": 8305
+          }
+        ]
+      },
+      {
+        "step": 11,
+        "selected": "D",
+        "dist": 5679,
+        "updates": [],
+        "frontier": [
+          {
+            "node": "12",
+            "cost": 7791
+          },
+          {
+            "node": "2",
+            "cost": 8256
+          },
+          {
+            "node": "2",
+            "cost": 8305
+          }
+        ]
+      }
+    ]
+  },
+  "astar": {
+    "distance": 5679,
+    "pathSymbols": [
+      "9",
+      "D"
+    ],
+    "pathIds": [
+      14,
+      4
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "selected": "9",
+        "g": 0,
+        "h": 5678,
+        "f": 5678,
+        "updates": [
+          {
+            "to": "B",
+            "old_g": null,
+            "new_g": 4792,
+            "h": 3386,
+            "f": 8178,
+            "via": "9"
+          },
+          {
+            "to": "D",
+            "old_g": null,
+            "new_g": 5679,
+            "h": 0,
+            "f": 5679,
+            "via": "9"
+          },
+          {
+            "to": "E",
+            "old_g": null,
+            "new_g": 4066,
+            "h": 6932,
+            "f": 10998,
+            "via": "9"
+          },
+          {
+            "to": "3",
+            "old_g": null,
+            "new_g": 4714,
+            "h": 1207,
+            "f": 5921,
+            "via": "9"
+          },
+          {
+            "to": "4",
+            "old_g": null,
+            "new_g": 3908,
+            "h": 7777,
+            "f": 11685,
+            "via": "9"
+          },
+          {
+            "to": "5",
+            "old_g": null,
+            "new_g": 2358,
+            "h": 5740,
+            "f": 8098,
+            "via": "9"
+          },
+          {
+            "to": "7",
+            "old_g": null,
+            "new_g": 3247,
+            "h": 7767,
+            "f": 11014,
+            "via": "9"
+          },
+          {
+            "to": "8",
+            "old_g": null,
+            "new_g": 4570,
+            "h": 6191,
+            "f": 10761,
+            "via": "9"
+          },
+          {
+            "to": "10",
+            "old_g": null,
+            "new_g": 2914,
+            "h": 4054,
+            "f": 6968,
+            "via": "9"
+          },
+          {
+            "to": "11",
+            "old_g": null,
+            "new_g": 5177,
+            "h": 3198,
+            "f": 8375,
+            "via": "9"
+          }
+        ],
+        "open": [
+          {
+            "node": "D",
+            "f": 5679
+          },
+          {
+            "node": "3",
+            "f": 5921
+          },
+          {
+            "node": "10",
+            "f": 6968
+          },
+          {
+            "node": "5",
+            "f": 8098
+          },
+          {
+            "node": "B",
+            "f": 8178
+          },
+          {
+            "node": "11",
+            "f": 8375
+          },
+          {
+            "node": "8",
+            "f": 10761
+          },
+          {
+            "node": "E",
+            "f": 10998
+          },
+          {
+            "node": "7",
+            "f": 11014
+          },
+          {
+            "node": "4",
+            "f": 11685
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "selected": "D",
+        "g": 5679,
+        "h": 0,
+        "f": 5679,
+        "updates": [],
+        "open": []
+      }
+    ]
+  },
+  "floydWarshall": {
+    "distance": 5679,
+    "pathSymbols": [
+      "9",
+      "D"
+    ],
+    "pathIds": [
+      14,
+      4
+    ],
+    "pairUpdates": [
+      {
+        "k": "B",
+        "prev": 5679,
+        "candidate": 8178,
+        "new": 5679,
+        "changed": false
+      },
+      {
+        "k": "D",
+        "prev": 5679,
+        "candidate": 5679,
+        "new": 5679,
+        "changed": false
+      },
+      {
+        "k": "3",
+        "prev": 5679,
+        "candidate": 5921,
+        "new": 5679,
+        "changed": false
+      },
+      {
+        "k": "8",
+        "prev": 5679,
+        "candidate": 10762,
+        "new": 5679,
+        "changed": false
+      },
+      {
+        "k": "9",
+        "prev": 5679,
+        "candidate": 5679,
+        "new": 5679,
+        "changed": false
+      },
+      {
+        "k": "11",
+        "prev": 5679,
+        "candidate": 8376,
+        "new": 5679,
+        "changed": false
+      }
+    ]
+  }
+}
